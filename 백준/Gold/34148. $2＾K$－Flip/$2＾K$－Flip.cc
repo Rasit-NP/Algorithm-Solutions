@@ -7,13 +7,12 @@ using llong = long long;
 int getPow(int k){
     llong res = 1;
 
-    int base = 2;
+    llong base = 2;
     while (k){
         if (k&1){
-            res *= base;
+            res = res * base % mod;
         }
 
-        res %= mod;
         base = (base * base) % mod;
         
         k >>= 1;
