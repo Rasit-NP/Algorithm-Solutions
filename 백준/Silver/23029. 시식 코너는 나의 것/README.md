@@ -1,4 +1,4 @@
-# [Unrated] 시식 코너는 나의 것 - 23029 
+# [Silver I] 시식 코너는 나의 것 - 23029 
 
 [문제 링크](https://acmicpc.net/problem/23029) 
 
